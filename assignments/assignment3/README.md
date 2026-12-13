@@ -40,8 +40,9 @@ Wrong input
 
 Note: catching `ValueError` is sufficient for the exception handling.
 
-To start the assignment type in the terminal:
+To start this assignment, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/assignments/assignment3
 code assignment3.py
 ```
 
@@ -71,21 +72,12 @@ python assignment3.py
 Test your function with base = 12 and height = 45 the function should return 270.
 
 
-## Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself before that...
-Login with your `GitHub username` and `Personal Access Token` when prompted. For security, you'll see asterisks (`*`) instead of the actual characters in your token.
-
-If you do not have generated a Personal Access ToKen follow the instructions:
-https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
-
-```
-check50 mkotsovoulou/ods6001a/main/assignments/assignment3
-```
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `assignment3.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

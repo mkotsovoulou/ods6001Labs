@@ -2,8 +2,9 @@
 
 Recall that Python supports multiple "data types" among them strings, floats and integers. It is important to note that the data type of a variable matters!
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab1_1
 code lab1_1.py
 ```
 
@@ -15,7 +16,7 @@ At first glance, the program looks like it
 
 But let's look more closely.
 
-Execute your program by typing: `python lab1_1.py` in the terminal window at bottom-right, followed by Enter.
+Execute your program by typing: `python lab1_1.py` in the Terminal at the bottom of the screen, followed by Enter.
 - When prompted for `x`, input `1`, followed by Enter.
 - When prompted for `y`, again input `1`, followed by Enter.
 
@@ -26,7 +27,7 @@ How curious!
 ### Not what you expected!
 Contrary to what this program thinks, 1 plus 1 does not equal 11! The sum should, of course, equal 2.
 
-Modify `lab1_1.py` in the text editor at top-right in such a way that the program correctly outputs the sum of `x` and `y`.
+Modify `lab1_1.py` in the editor in such a way that the program correctly outputs the sum of `x` and `y`.
 
 <details>
 <summary>
@@ -74,22 +75,12 @@ python lab1_1.py
 Make sure that the output is 2.0!
 
 
-### Check Your Code
-
-Execute the command below to evaluate the correctness of your code using `check50`, but be sure to test it yourself before that...
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab1_1
-```
-
-Execute the command below to evaluate the style of your code using `style50`.
-
-```
-style50 lab1_1.py
-```
-
 ## Submit your code
-Download the py code and upload it to Blackboard.
+
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab1_1.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

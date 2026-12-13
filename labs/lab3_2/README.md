@@ -7,12 +7,13 @@
 > - search inside strings for data
 > - parse data
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab3_2
 code lab3_2.py
 ```
 
-In `lab3_2.py` in the text editor at top-right, write a program which will:
+In `lab3_2.py` in the editor, write a program which will:
 Search in a file named `datafile.txt` for all values in the `xmax` attribute, add them and display the sum.
 Open the datafile to observe the structure of the data...
 
@@ -133,22 +134,14 @@ For the sample datafile provides the sum of all xmax should be 13487.
 
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself also.
-
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab3_2
-```
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab3_2.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
-
 
 # Done!
 :tada:

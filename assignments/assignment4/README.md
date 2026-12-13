@@ -22,8 +22,9 @@ Create a program which will read a text file containing some text and determine 
 Remember to strip all spaces before and after your string before proceeding.
 You can replace all instances of two spaces with one space.
 
-To start the assignment type in the terminal:
+To start this assignment, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/assignments/assignment4
 code assignment4.py
 ```
 
@@ -77,21 +78,12 @@ sample6.txt should return document
 
 
 
-## Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself before that...
-Login with your `GitHub username` and `Personal Access Token` when prompted. For security, you'll see asterisks (`*`) instead of the actual characters in your token.
-
-If you do not have generated a Personal Access ToKen follow the instructions:
-https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
-
-```
-check50 mkotsovoulou/ods6001a/main/assignments/assignment4
-```
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `assignment4.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

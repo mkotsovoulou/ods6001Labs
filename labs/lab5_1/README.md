@@ -6,12 +6,13 @@
 > - Use collection methods to manage elements
 > - Iterate over collection elements
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab5_1
 code lab5_1.py
 ```
 
-In `lab5_1.py` in the text editor at top-right, write a program which will read a file and calculate letter frequency. At the end it should print the letters with the largest frequency. Your program should convert all characters to uppercase and only count the letters A-Z, ignoring spaces or punctuation marks or numbers.
+In `lab5_1.py` in the editor, write a program which will read a file and calculate letter frequency. At the end it should print the letters with the largest frequency. Your program should convert all characters to uppercase and only count the letters A-Z, ignoring spaces or punctuation marks or numbers.
 
 You can use the text file `article1.txt` provided in the workspace as sample input, but you can upload your own text file if you want...
 
@@ -108,28 +109,14 @@ Check that your code produces correct results.
 
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself also.
-
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab5_1
-```
-
-Execute the below to evaluate the style of your code using `style50`.
-
-```
-style50 lab5_1.py
-```
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab5_1.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
-
 
 # Done!
 :tada:

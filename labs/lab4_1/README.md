@@ -7,12 +7,13 @@
 > - add data to a list
 > - search in a list
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab4_1
 code lab4_1.py
 ```
 
-In `lab4_1.py` in the text editor at top-right, write a program which will:
+In `lab4_1.py` in the editor, write a program which will:
 
 - Open the datafile.txt and read it line by line.
 
@@ -46,21 +47,14 @@ For the sample datafile the outout shoud be:
 ['Arise', 'But', 'It', 'Juliet', 'Who', 'already', 'and', 'breaks', 'east', 'envious', 'fair', 'grief', 'is', 'kill', 'light', 'moon', 'pale', 'sick', 'soft', 'sun', 'the', 'through', 'what', 'window', 'with', 'yonder']
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself also.
-
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab4_1
-```
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab4_1.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
-
 
 # Done!
 :tada:

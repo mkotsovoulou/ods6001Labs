@@ -4,12 +4,13 @@
 > - implement object classes and develop program to use them
 > - test, debug and predict program behaviour
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab6_1
 code lab6_1.py
 ```
 
-In `lab6_1.py` in the text editor at top-right, The exercise template contains a pre-defined ShoppingList class, which can be used to model a shopping list. Your task is to add a method to the class definition. You do not need to change any methods already defined.
+In `lab6_1.py` in the editor, The exercise template contains a pre-defined ShoppingList class, which can be used to model a shopping list. Your task is to add a method to the class definition. You do not need to change any methods already defined.
 
 ## Specifications
 
@@ -85,29 +86,14 @@ pineapple: 1 units
 Before submitting, comment out the printing of the shopping list items and just output the total number of items
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself also.
-
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab6_1
-```
-
-Execute the below to evaluate the style of your code using `style50`.
-
-```
-style50 lab6_1.py
-```
-
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab6_1.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
-
 
 # Done!
 :tada:

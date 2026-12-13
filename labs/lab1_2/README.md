@@ -1,7 +1,8 @@
 # Python Lab 1.2: Using Build-in Functions
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab1_2
 code lab1_2.py
 ```
 
@@ -52,15 +53,14 @@ python lab1_2.py
 Make sure that the output is correct. For `John` it should display `4`, and the lowest letter is `H` (in uppercase)
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself before that...
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
 
+1. In the Explorer on the left, right-click `lab1_2.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
+
+![Image of download](download.png)
 
 # Done!
 :tada:

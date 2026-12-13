@@ -23,8 +23,9 @@ for example: 10 5 2
 
 I am using sample numbers and not the actual output
 
-To start the assignment type in the terminal:
+To start this assignment, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/assignments/assignment6
 code assignment6.py
 ```
 
@@ -37,17 +38,12 @@ python assignment6.py
 ```
 
 
-## Check Your Code
-
-```
-check50 mkotsovoulou/ods6001a/main/assignments/assignment6
-```
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
 
+1. In the Explorer on the left, right-click `assignment6.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

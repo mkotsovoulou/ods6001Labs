@@ -5,12 +5,13 @@
 > - add keys and values to dictionaries
 > - increment values based on keys
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab4_2
 code lab4_2.py
 ```
 
-In `lab4_2.py` in the text editor at top-right, write a program which will:
+In `lab4_2.py` in the editor, write a program which will:
 
 Write a program to read through the `2021-07-08_clean-hashtags.tsv` and figure out the tag containing keywords around the coronavirus such as 'virus','coronavirus', 'vaccine', 'covid' with the most mentions.
 
@@ -109,21 +110,14 @@ For the sample datafile the output should be:
 
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself also.
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab4_2
-```
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab4_2.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
-
 
 # Done!
 :tada:

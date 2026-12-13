@@ -9,12 +9,13 @@
 > - validate user input
 > - handle exceptions
 
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab2_2
 code lab2_2.py
 ```
 
-In `lab2_2.py` in the text editor at top-right, write a program which will:
+In `lab2_2.py` in the editor, write a program which will:
 
 1. Define an add() function:
     - The function should accept one parameter called `x`, and return the `total`
@@ -185,7 +186,7 @@ Remember in order to execute your code you type in the terminal:
 python lab2_2.py
 ```
 
-Use the following test data to make sure your program produces correct resutls.
+Use the following test data to make sure your program produces correct results.
 
 ### TEST 1:
 
@@ -217,27 +218,12 @@ Type a number to add:a
 Wrong input
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself using:
-
-- [x] 0 as numbers to add
-- [x] -2 as numbers to add
-- [x] 3 as how many numbers to add, and 5,5,5 as data
-- [x] a as numbers to add
-- [x] 2 as numbers to add, and a as data
-:tada:
-
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab2_2
-```
-
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab2_2.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

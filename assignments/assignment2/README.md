@@ -15,8 +15,9 @@ Add exception handling so if the user types characters instead of a number the p
 
 Compute and display **only** the amount to pay depending on the hours worked.
 
-To start the assignment type in the terminal:
+To start this assignment, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/assignments/assignment2
 code assignment2.py
 ```
 
@@ -28,7 +29,7 @@ code assignment2.py
 python assignment2.py
 ```
 
-Use the following test data to make sure your program produces correct resutls.
+Use the following test data to make sure your program produces correct results.
 
 ### TEST 1:
 
@@ -59,22 +60,12 @@ Wrong input
 If you want you can test your program with different inputs!
 
 
-## Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself before that...
-Login with your `GitHub username` and `Personal Access Token` when prompted. For security, you'll see asterisks (`*`) instead of the actual characters in your token.
-
-If you do not have generated a Personal Access ToKen follow the instructions:
-https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
-
-```
-check50 mkotsovoulou/ods6001a/main/assignments/assignment2
-```
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `assignment2.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

@@ -35,8 +35,9 @@ In this practice we will use a csv file which contains nutritial information in 
 - rating: a rating of the cereals (Possibly from Consumer Reports?
 
 ## To Do:
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab7_1
 code lab7_1.py
 ```
 
@@ -105,29 +106,14 @@ python lab7_1.py
 ```
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself also.
-
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab7_1
-```
-
-Execute the below to evaluate the style of your code using `style50`.
-
-```
-style50 lab7_1.py
-```
-
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab7_1.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
-
 
 # Done!
 :tada:

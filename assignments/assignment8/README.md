@@ -62,8 +62,9 @@ Loop through the categories and in this Loop, iterate over the products.
 
 </details>
 
-To start the assignment type in the terminal:
+To start this assignment, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/assignments/assignment8
 code assignment8.py
 ```
 
@@ -76,16 +77,12 @@ python assignment8.py
 ```
 
 
-## Check Your Code
-
-```
-check50 mkotsovoulou/ods6001a/main/assignments/assignment8
-```
-
-
 ## Submit your code
 
-When you are happy with your solution, download the code and the stats.txt and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `assignment8.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

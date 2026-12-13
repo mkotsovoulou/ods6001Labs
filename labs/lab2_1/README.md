@@ -1,10 +1,11 @@
 # Python Lab 2.1: Conditionals
-To start this lab practice type in the terminal:
+To start this lab practice, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/labs/lab2_1
 code lab2_1.py
 ```
 
-In `lab2_1.py` in the text editor at top-right, write a few python commands to:
+In `lab2_1.py` in the editor, write a few python commands to:
 
 1. Ask the user to type their score in a test and store it in a variable
 2. Test if the score entered by the user falls within the valid range from 0 to 100. If not display `Invalid score`.
@@ -140,7 +141,7 @@ Remember in order to execute your code you type in the terminal:
 python lab2_1.py
 ```
 
-Use the following test data to make sure your program produces correct resutls.
+Use the following test data to make sure your program produces correct results.
 
 ### TEST 1:
 
@@ -158,24 +159,12 @@ Enter your score: 60
 D
 
 
-### Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself using:
-
-
-- [x] a number out of the valid range
-- [x] a character or word as input
-- [x] a number below 60
-- [x] a number in every possible range :tada:
-
-
-```
-check50 mkotsovoulou/ods6001a/main/labs/lab2_1
-```
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `lab2_1.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

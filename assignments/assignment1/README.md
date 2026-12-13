@@ -10,11 +10,11 @@
 
 Write a program to prompt the user to input hours worked and rate per hour. Compute and display the amount to pay.
 
-To start the assignment type in the terminal:
+To start this assignment, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/assignments/assignment1
 code assignment1.py
 ```
-
 
 *Remember*: You should use input to read a string and float() to convert the string to a number. Do not worry about error checking or bad user data at this point.
 
@@ -25,7 +25,7 @@ code assignment1.py
 python assignment1.py
 ```
 
-Use the following test data to make sure your program produces correct resutls.
+Use the following test data to make sure your program produces correct results.
 
 Enter hours worked: 35
 
@@ -36,21 +36,12 @@ Enter rate per hour: 2.75
 If you want you can test your program with different inputs!
 
 
-## Check Your Code
-
-Execute the below to evaluate the correctness of your code using `check50`, but be sure to test it yourself before that...
-Login with your `GitHub username` and `Personal Access Token` when prompted. For security, you'll see asterisks (`*`) instead of the actual characters in your token.
-
-If you do not have generated a Personal Access ToKen follow the instructions:
-https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
-
-```
-check50 mkotsovoulou/ods6001a/main/assignments/assignment1
-```
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackbaord.
+When you are happy with your solution:
+
+1. In the Explorer on the left, right-click `assignment1.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 

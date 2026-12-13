@@ -25,8 +25,9 @@
 6. Calculate the sum of all balances in the list and print it
 
 
-To start the assignment type in the terminal:
+To start this assignment, open your course Codespace (see *Set Up Your Programming Environment* in Blackboard) and type in the Terminal:
 ```
+cd /workspaces/ods6001Labs/assignments/assignment7
 code assignment7.py
 ```
 
@@ -39,16 +40,12 @@ python assignment7.py
 ```
 The sum of all balances after the interest is applied should be 2346.0
 
-## Check Your Code
-
-```
-check50 mkotsovoulou/ods6001a/main/assignments/assignment7
-```
-
 ## Submit your code
 
-When you are happy with your solution, download the code and upload it to Blackboard.
+When you are happy with your solution:
 
+1. In the Explorer on the left, right-click `assignment7.py` and choose **Download**.
+2. In Blackboard, open the matching item, drag the file into the submission area and click **Submit**.
 
 ![Image of download](download.png)
 
